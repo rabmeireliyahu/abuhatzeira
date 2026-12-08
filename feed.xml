@@ -1624,5 +1624,14 @@
       <itunes:duration>00:10:13</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>השם שומע אותך!  - לא משנה באיזה דרך אתה מדבר איתו!</title>
+      <description>השם שומע אותך!  - לא משנה באיזה דרך אתה מדבר איתו!</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/otzar-abuhatzeira-shiurim/%D7%94%D7%A9%D7%9D%20%D7%A9%D7%95%D7%9E%D7%A2%20%D7%90%D7%95%D7%AA%D7%9A%21%20%20-%20%D7%9C%D7%90%20%D7%9E%D7%A9%D7%A0%D7%94%20%D7%91%D7%90%D7%99%D7%96%D7%94%20%D7%93%D7%A8%D7%9A%20%D7%90%D7%AA%D7%94%20%D7%9E%D7%93%D7%91%D7%A8%20%D7%90%D7%99%D7%AA%D7%95%21.mp3" length="6019724" type="audio/mpeg"/>
+      <guid isPermaLink="false">השם שומע אותך!  - לא משנה באיזה דרך אתה מדבר איתו!.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 19:13:43 -0000</pubDate>
+      <itunes:duration>00:10:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
   </channel>
 </rss>
